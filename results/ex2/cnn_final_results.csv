@@ -1,0 +1,2 @@
+model,parameters,train_accuracy,validation_accuracy,test_accuracy,train_loss,validation_loss,test_loss
+CNN,60362,84.34222222222222,72.24,71.7,0.4795295952373081,0.8548898500442504,0.8630204574584961
