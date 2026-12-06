@@ -1,0 +1,2 @@
+model,parameters,train_accuracy,validation_accuracy,test_accuracy,train_loss,validation_loss,test_loss
+MLP (tuned),8408074,75.00666666666666,64.6,64.58,0.7194058147854275,1.0139849792480469,1.0142143711090088
