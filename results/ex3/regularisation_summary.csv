@@ -1,0 +1,7 @@
+,train_acc,train_acc,val_acc,val_acc,test_acc,test_acc,gap_train_test,gap_train_test,train_loss,train_loss,test_loss,test_loss
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,,,
+Baseline,82.896,2.9,71.607,0.283,71.3,0.269,11.596,2.7,0.51,0.085,0.872,0.03
+Dropout,82.961,0.848,74.827,0.636,74.753,0.369,8.207,0.48,0.519,0.024,0.74,0.013
+Augmentation,78.795,0.46,74.347,0.286,74.32,0.521,4.475,0.254,0.621,0.012,0.753,0.014
+Dropout + Augmentation,76.216,0.35,73.313,0.461,73.36,0.32,2.856,0.035,0.693,0.005,0.769,0.009
